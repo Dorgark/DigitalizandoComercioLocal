@@ -12,7 +12,7 @@ Esta Landing Page resolve esse problema atuando como uma **vitrine digital inter
 
 Você pode testar a vitrine digital acessando o link abaixo:
 
-👉 **[Insira aqui o link do GitHub Pages ou Vercel]**
+👉 **digitalizando-comercio-local.vercel.app**
 
 ---
 *Made by Caique Barbosa*
