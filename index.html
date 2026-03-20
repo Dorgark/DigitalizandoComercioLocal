@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="./res/svg/cake-icon.svg">
+        <h1>lilicakebox</h1>
+    </header>
+    <main>
+        <section class="sobre-section">
+            <h2>Sobre a lilicakebox</h2>
+            <p>Somos uma confeitaria artesanal apaixonada por transformar ingredientes simples em arte! Trabalhamos com muito carinho para entregar não apenas bolos, mas momentos deliciosos e inesquecíveis para o seu dia a dia.</p>
+        </section>
+        <section class="product-section">
+            <div id="product-container-1"class="product-container">
+                <img class="img-product"src="./res/img/bagecake.jpg" alt="imagem de bolo bege">
+                <div class="desc-container">
+                    <p>Charlotte de Morango</p>
+                    <p>R$ 229.99</p>
+                </div>
+                <div class="amount-container">
+                    <button onclick="retirarItem('bolo1', 229.99)"><img src="./res/svg/minus-icon.svg" alt="icone de subtração"></button>
+                    <p id="product-amount-1">0</p>
+                    <button onclick="adicionarItem('bolo1', 229.99)"><img src="./res/svg/add-icon.svg" alt="icone de adiçao"></button>
+                </div>
+            </div>
+            <div id="product-container-2"class="product-container">
+                <img class="img-product" src="./res/img/bluecake.jpg" alt="imagem de bolo bege">
+                <div class="desc-container">
+                    <p>Drip Cake</p>
+                    <p>R$ 359.99</p>
+                </div>
+                <div class="amount-container">
+                    <button onclick="retirarItem('bolo2', 359.99)"><img src="./res/svg/minus-icon.svg" alt="icone de subtração"></button>
+                    <p id="product-amount-2">0</p>
+                    <button onclick="adicionarItem('bolo2', 359.99)"><img src="./res/svg/add-icon.svg" alt="icone de adiçao"></button>
+                </div>
+            </div>
+            <div id="product-container-3"class="product-container">
+                <img class="img-product" src="./res/img/rusticcake.jpg" alt="imagem de bolo bege">
+                <div class="desc-container">
+                    <p>Bolo Rústico de Casamento</p>
+                    <p>R$ 799.99</p>
+                </div>
+                <div class="amount-container">
+                    <button onclick="retirarItem('bolo3', 799.99)"><img src="./res/svg/minus-icon.svg" alt="icone de subtração"></button>
+                    <p id="product-amount-3">0</p>
+                    <button onclick="adicionarItem('bolo3', 799.99)"><img src="./res/svg/add-icon.svg" alt="icone de adiçao"></button>
+                </div>
+            </div>
+            <div class="cart-container">
+                <img src="./res/svg/bag-icon.svg">
+                <h2>Total: R$ <span id="valor-total">0.00</span></h2>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 lilicakebox. Feito com muito ❤️ para você!</p>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
